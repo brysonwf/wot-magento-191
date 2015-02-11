@@ -72,11 +72,16 @@ $table = $installer->getConnection()
         'nullable'  => true,
         'default'   => null,
         ), 'Fax')
-   
-   ->addColumn('url', Varien_Db_Ddl_Table::TYPE_TEXT, 255, array(
+
+    ->addColumn('url', Varien_Db_Ddl_Table::TYPE_TEXT, 255, array(
         'nullable'  => true,
         'default'   => null,
-        ), 'Store Url')
+    ), 'Store Url')
+
+    ->addColumn('type', Varien_Db_Ddl_Table::TYPE_TEXT, 255, array(
+        'nullable'  => true,
+        'default'   => null,
+    ), 'Store Type')
    
    ->addColumn('email', Varien_Db_Ddl_Table::TYPE_TEXT, 255, array(
         'nullable'  => true,
